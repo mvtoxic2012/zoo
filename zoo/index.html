@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hayvonot Olami</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>MENING SAYTIMGA XUSH KELIBSIZ!</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Bosh Sahifa</a></li>
+                <li><a href="#about">Biz Haqimizda</a></li>
+                <li><a href="#animals">Hayvonlar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+        <div class="hero">
+            <h2>Hayvonot Olami Bilan Tanishing</h2>
+            <p>Tabiatning eng go'zal va ajoyib hayvonlari haqida ma'lumotlar oling.</p>
+            <a href="#animals" class="btn">Hayvonlarni Ko'rish</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Hayvonot Dunyosi Haqida</h2>
+        <p>Hayvonlar, hayvonot dunyosi – organik olam sistemasidagi yirik boʻlimlardan biri.Hayvonlarning bundan 1 – 1,5 milliard yil ilgari okean
+             suvida mikroskopik, xlorofillsiz amyobasimon xivchinlilar shaklida paydo boʻlgani taxmin qilinadi. Hayvonlarning eng qadimgi qazilma 
+             qoldiqlari yoshi 0,8 milliard yildan oshmaydi. Koʻp hujayrali hayvonlar – boʻshliqichlilar, chuvalchanglar, tuban boʻgʻim-oyoqlilarning
+             dastlabki qoldiqlari soʻnggi kembriy qatlamlaridan boshlab (mil.dan 690–570 million yil avval) uchraydi. Kembriy davri boshlarida 
+             (mil.dan 570–490 million yil avval) tashqi mineral skeletli (chigʻanoqli yoki xitinli) dengiz umurtqasizlarining koʻpchilik guruxlari
+             (trilobitalar, jabraoyoqlilar, mollyuskalar, arxeotsiatlar) rivojlangan. Kembriyning oxirida tashqi skeletga ega boʻlgan umurtqasizlar
+             (toʻgarak ogʻizlilartsht qadimgi ajdodlari) kelib chiqqan. Silurda (mil.dan 445–400 million yil avval) hayvonlar oʻsimliklar bilan bir
+             vaqtda quruqtik yuzasini egallay boshlaydi. Silurning keyingi davrida, dastlabki chayonlar, devon oxiridan boshlab 
+             (mil.dan 400–345 million yil avval) dastlabki quruqlikda yashovchi umurtqalilar – suvda hamda quruqlikda yashovchilar rivojlangan.
+             Karbon davrida (mil.dan 345–280 million yil avval) quruqlikda umurtqasizlardan hasharotlar, umurtqalilardan tuban tuzilishga ega 
+             boʻlgan sudralib yuruvchilar va suvda hamda quruqlikda yashovchilar, Mezozoyning trias, yura va boʻr davrlarida 
+             (mil.dan 230–66 million yil avval) sudralib yuruvchilar hukmronlik qilgan. Trias oʻrtalarida (mil.dan 230–195 million yil avval)
+             dinozavrlar, bu davr oxirida sut emizuvchilar kelib chiqqan. Qushlar yura davrining oxiridan (mil.dan 195–136 million yil avval)
+             maʼlum. Boʻr davrining oxiriga kelib (mil.dan 136– 66 million yil avval) koʻpchilik dengiz umurtqasizlari,
+             dengiz va quruqlikda yashovchi sudralib yuruvchilar, jumladan. dinozavrlar qirilib ketadi; ular oʻrnini qushlar va sut emizuvchilar 
+             egallaydi.</p>
+    </section>
+
+    <section id="animals" class="animals">
+        <h2>Hayvonlar</h2>
+        <div class="animal-cards">
+            <div class="card" id="lion">
+                <img src="lion-landing-photo.jpg" alt="Sher">
+                <h3>Sher</h3>
+                <p>Sher juda kuchli va yirik yirtqich hayvon.</p>
+            </div>
+            <div class="card" id="elephant">
+                <img src="Elefant.jpg" alt="Fil">
+                <h3>Fil</h3>
+                <p>Fil yirik, uzun quloqlarga ega va qudratli hayvon.</p>
+            </div>
+            <div class="card" id="tiger">
+                <img src="tiger.png" alt="Yo'lbars">
+                <h3>Yo'lbars</h3>
+                <p>Yo'lbarsning jismoniy kuchi va tezligi juda yuqori.</p>
+            </div>
+            <div class="card" id="panda">
+                <img src="panda-large-photo.webp" alt="Panda">
+                <h3>Panda</h3>
+                <p>Panda tinch va ozuqa izlaydigan o'simlik yeyuvchi hayvon.</p>
+            </div>
+            <div class="card">
+                <img src="dinozavr.rasm.jpg" alt="Dinozavr">
+                <h3>Dinozavr</h3>
+                <p>Dinozavr juda katta yirtqich hayvon bo'lib, u faqat o'tmishda bo'lgan</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Aloqa</h2>
+        <form id="contactForm">
+            <label for="name">Ismingiz:</label>
+            <input type="text" id="name" placeholder="Ismingizni kiriting" required>
+            <label for="email">Elektron Pochta:</label>
+            <input type="email" id="email" placeholder="Pochta manzilingizni kiriting" required>
+            <label for="message">Xabar:</label>
+            <textarea id="message" placeholder="Xabaringizni kiriting" required></textarea>
+            <button type="submit" class="btn">Yuborish</button>
+        </form>
+        <div id="responseMessage" class="hidden"></div>
+    </section>
+
+    <footer>
+        <p>2025 © Hayvonot Olami | Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
